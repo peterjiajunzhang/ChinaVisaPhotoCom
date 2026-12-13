@@ -4,7 +4,7 @@ Live site: **https://china.visaphoto1tap.com/**
 
 | Path | Purpose |
 |------|---------|
-| `index.html` | Landing with live iPhone App Store download |
+| `index.html` | Landing with live App Store and Google Play downloads |
 | `privacy.html` | Privacy policy (linked from App Store Connect) |
 | `china-visa-photo-australia/` | English guide for ordinary-passport visa applicants lodging from Australia |
 | `BingSiteAuth.xml` | Bing Webmaster Tools ownership verification for the China website |
@@ -58,7 +58,7 @@ The homepage links directly to the [U.S. application section of the China upload
 
 Coverage includes 2 pages with existing store actions. Guide indexes, policy and support pages without store links retain their original navigation.
 
-Website attribution uses one campaign for each canonical page and destination app. Repeated links to the same app on a page share its campaign. iPhone links retain the developer's existing provider token. Google Play uses its supported campaign parameter for eligible US links. The previous shared campaigns remain in deployment history and existing campaign records.
+Website attribution uses one campaign for each canonical page and destination app. Repeated links to the same app on a page share its campaign. iPhone links retain the developer's existing provider token. Google Play links carry the same campaign in their `referrer` UTM parameters. The previous shared campaigns remain in deployment history and existing campaign records.
 
 Direct store links still work if the counter cannot load. A real store link click sends the canonical page path and store/app target to a first-party counter. It uses no cookies or user/device identifiers, sends no photos, and stores aggregate counts. Automated checks use a separate QA flag. The counter records supported browser activations of direct store links. Store reports provide downloads when their reporting thresholds are met. Choosing a country site attributes the eventual download to the page that links directly to the store. [Website analytics disclosure](https://us.visaphoto1tap.com/privacy.html#website-analytics)
 
